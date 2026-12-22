@@ -1,0 +1,16 @@
+{
+  "bc_1k": {
+    "source": "Яндекс Практикум (готовые веса и логи)",
+    "url": "https://disk.yandex.ru/d/0mJcJ3Gsg9hiwQ",
+    "checkpoint": "/content/drive/MyDrive/Physical_AI/Practice_3/logs/course_bc_1k/checkpoints/best.pt",
+    "sha256": "a144b33ca1cd5a8f9f81baa1ed3adf76bf99f4fa64856471356045b86daaae1c",
+    "dataset_episodes": 1000
+  },
+  "bc_10k": {
+    "source": "Яндекс Практикум (готовые веса и логи)",
+    "url": "https://disk.yandex.ru/d/0mJcJ3Gsg9hiwQ",
+    "checkpoint": "/content/drive/MyDrive/Physical_AI/Practice_3/logs/bc_10k/checkpoints/best.pt",
+    "sha256": "7a55f66c4ba59fa4184fd22405856b642965d10dba25dd74fb65351fd64b0c60",
+    "dataset_episodes": 10000
+  }
+}

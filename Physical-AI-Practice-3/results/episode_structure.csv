@@ -1,0 +1,6 @@
+parameter,value
+Images shape,"(28, 84, 84, 3)"
+Actions shape,"(28, 8)"
+Success,1
+Images dtype,uint8
+Total steps,28
